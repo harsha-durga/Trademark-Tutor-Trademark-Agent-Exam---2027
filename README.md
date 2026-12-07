@@ -1,4 +1,4 @@
-# Trade Mark Tutor (Trademark Agent Exam - 2027)
+# Trade Mark Tutor (Trademark Agent Exam - 2027) - index.html is the working file. Just download and open in Chrome browser.
 
 A self-contained, interactive single-page web application designed as a personalized study companion for the **Indian Trade Marks Agent Examination (2027)** *(Geographical Indications excluded)*.
 
